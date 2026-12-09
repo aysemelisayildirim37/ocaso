@@ -1,0 +1,343 @@
+
+/* GENEL AYARLAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5F0;
+    color: #302820;
+}
+
+
+/* ÜST MENÜ */
+
+header {
+    width: 100%;
+    background-color: #F8F5F0;
+}
+
+.ust-menu {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    color: #55483D;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #55483D;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #B28C68;
+}
+
+
+/* ÜRÜNLER ALT MENÜSÜ */
+
+.alt-menu {
+    display: none;
+    position: absolute;
+    top: 25px;
+    left: 0;
+    background-color: white;
+    min-width: 160px;
+    padding: 12px;
+    box-shadow: 0 5px 15px #00000015;
+    z-index: 10;
+}
+
+.urun-menu:hover .alt-menu {
+    display: block;
+}
+
+.alt-menu li {
+    padding: 10px;
+}
+
+
+/* ÜYE GİRİŞ ALANI */
+
+.uye-alani a {
+    text-decoration: none;
+    color: white;
+    background-color: #55483D;
+    padding: 12px 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.uye-alani a:hover {
+    background-color: #A78B70;
+}
+
+
+/* ANA GÖRSEL ALANI */
+
+.ana-alan {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 6%;
+    gap: 40px;
+}
+
+.ana-yazi {
+    flex: 1;
+}
+
+.kucuk-baslik {
+    color: #A78B70;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.ana-yazi h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.aciklama {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #796D62;
+    max-width: 420px;
+    margin-bottom: 35px;
+}
+
+.urun-butonu {
+    display: inline-block;
+    background-color: #55483D;
+    color: white;
+    text-decoration: none;
+    padding: 16px 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.urun-butonu:hover {
+    background-color: #A78B70;
+}
+
+.ana-gorsel {
+    flex: 1;
+}
+
+.ana-gorsel img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+/* KATEGORİLER */
+
+.kategoriler {
+    padding: 80px 6%;
+    text-align: center;
+}
+
+.bolum-basligi p {
+    color: #A78B70;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.bolum-basligi h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.kategori-kartlari {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.kategori-karti {
+    min-height: 230px;
+    background-color: #E9DFD2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #55483D;
+    transition: 0.3s;
+}
+
+.kategori-karti:nth-child(2) {
+    background-color: #D8C9B8;
+}
+
+.kategori-karti:hover {
+    transform: translateY(-5px);
+}
+
+.kategori-karti h3 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.kategori-karti p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.kategori-karti span {
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+
+/* ALT BİLGİ */
+
+footer {
+    background-color: #55483D;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* TELEFON VE TABLET UYUMU */
+
+@media screen and (max-width: 900px) {
+
+    .ust-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 25px 4%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .ana-alan {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ana-yazi h1 {
+        font-size: 42px;
+    }
+
+    .aciklama {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ana-gorsel {
+        width: 100%;
+    }
+
+    .ana-gorsel img {
+        height: 400px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .logo {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .ana-yazi h1 {
+        font-size: 35px;
+    }
+
+    .ana-gorsel img {
+        height: 300px;
+    }
+
+    .kategori-kartlari {
+        grid-template-columns: 1fr;
+    }
+
+    .bolum-basligi h2 {
+        font-size: 27px;
+    }
+}
+.account-menu {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    min-width: 145px;
+    background-color: #f8f5ef;
+    border: 1px solid #d8cabb;
+    z-index: 1000;
+    padding: 8px;
+}
+
+.dropdown button {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    color: #554536;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    text-align: left;
+}
+
+.dropdown button:hover {
+    background-color: #eee5d9;
+}

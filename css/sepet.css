@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f0e8;
+    color: #554536;
+    font-family: Georgia, serif;
+}
+
+/* ÜST MENÜ */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #d8cabb;
+}
+
+.logo {
+    font-size: 30px;
+    color: #554536;
+    text-decoration: none;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #554536;
+}
+
+/* SEPET ALANI */
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 60px auto;
+    min-height: 450px;
+}
+
+.small-title {
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 45px;
+    font-size: 32px;
+}
+
+/* BOŞ SEPET */
+
+.empty-cart {
+    text-align: center;
+    padding: 70px 20px;
+    border: 1px solid #d8cabb;
+}
+
+.empty-cart h2 {
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    margin-bottom: 25px;
+}
+
+.empty-cart a {
+    display: inline-block;
+    color: #806b55;
+    text-decoration: none;
+    border-bottom: 1px solid #806b55;
+    padding-bottom: 5px;
+}
+
+/* SEPETTEKİ ÜRÜNLER */
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid #d8cabb;
+}
+
+.cart-item img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.item-info h3 {
+    margin-bottom: 10px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.quantity button {
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: 1px solid #806b55;
+    color: #554536;
+    cursor: pointer;
+}
+
+.remove-button {
+    background: none;
+    border: none;
+    color: #966050;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.product-total {
+    white-space: nowrap;
+}
+
+/* TOPLAM VE BUTONLAR */
+
+.cart-summary {
+    margin-top: 35px;
+    padding: 25px;
+    border: 1px solid #d8cabb;
+    text-align: right;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.total strong {
+    font-size: 25px;
+    color: #806b55;
+}
+
+.cart-summary button {
+    padding: 13px 25px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+}
+
+.cancel-button {
+    background: transparent;
+    border: 1px solid #806b55;
+    color: #554536;
+}
+
+.confirm-button {
+    background: #554536;
+    color: white;
+    border: 1px solid #554536;
+}
+
+/* ALT BİLGİ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #d8cabb;
+    margin-top: 50px;
+}
+
+/* TELEFON UYUMLULUĞU */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+
+    .cart-item img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .cart-summary button {
+        margin: 5px 0;
+    }
+}

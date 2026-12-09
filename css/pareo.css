@@ -1,0 +1,164 @@
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f5f0;
+    color: #292521;
+    font-family: Georgia, serif;
+}
+
+/* ÜST MENÜ */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-color: white;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #292521;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #292521;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #98765b;
+}
+
+/* BAŞLIK */
+.baslik {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.baslik p:first-child {
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.baslik h1 {
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.baslik p:last-child {
+    color: #777;
+    font-size: 17px;
+}
+
+/* PAREO KARTLARI */
+.pareo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 20px;
+    padding: 20px 45px 70px;
+}
+
+.urun-kart {
+    text-align: center;
+    background-color: white;
+    padding-bottom: 25px;
+}
+
+.urun-kart img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.urun-kart h2 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-top: 18px;
+}
+
+.urun-kart p {
+    margin: 12px 0 18px;
+    font-size: 16px;
+}
+
+.urun-kart a {
+    display: inline-block;
+    background-color: #292521;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.urun-kart a:hover {
+    background-color: #98765b;
+}
+
+/* ALT BİLGİ */
+footer {
+    background-color: #292521;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    .pareo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .baslik h1 {
+        font-size: 32px;
+    }
+
+    .pareo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 15px;
+        gap: 20px 12px;
+    }
+
+    .urun-kart img {
+        height: 220px;
+    }
+
+    .urun-kart h2 {
+        font-size: 16px;
+    }
+
+    .urun-kart a {
+        padding: 10px;
+    }
+}

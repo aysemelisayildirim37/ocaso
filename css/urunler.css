@@ -1,0 +1,160 @@
+/* GENEL AYARLAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f8f5f0;
+    color: #292521;
+    font-family: Georgia, serif;
+}
+
+/* ÜST MENÜ */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #292521;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292521;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #98765b;
+}
+
+/* SAYFA BAŞLIĞI */
+.baslik {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.baslik p:first-child {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.baslik h1 {
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.baslik p:last-child {
+    font-size: 17px;
+    color: #777;
+}
+
+/* ÜRÜN KARTLARI */
+.urunler-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 25px;
+    padding: 30px 60px 70px;
+}
+
+.urun-kart {
+    text-align: center;
+    background-color: #ffffff;
+    padding-bottom: 25px;
+}
+
+.urun-kart img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+
+.urun-kart h2 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-top: 20px;
+}
+
+.urun-kart p {
+    font-size: 16px;
+    margin: 12px 0 20px;
+}
+
+.urun-kart a {
+    display: inline-block;
+    background-color: #292521;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 14px;
+}
+
+.urun-kart a:hover {
+    background-color: #98765b;
+}
+
+/* ALT BİLGİ */
+footer {
+    background-color: #292521;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* TELEFON UYUMLULUĞU */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .baslik h1 {
+        font-size: 32px;
+    }
+
+    .urunler-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 25px 12px;
+    }
+
+    .urun-kart img {
+        height: 230px;
+    }
+
+    .urun-kart h2 {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 400px) {
+    .urunler-grid {
+        grid-template-columns: 1fr;
+    }
+}

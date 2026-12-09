@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f0e8;
+    font-family: Georgia, serif;
+    color: #554536;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 5px;
+    color: #554536;
+    text-decoration: none;
+}
+
+.home {
+    color: #554536;
+    text-decoration: none;
+}
+
+main {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.about-box {
+    width: 550px;
+    min-height: 550px;
+    border: 1px solid #a58b70;
+    padding: 65px 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+}
+
+.small-title {
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: normal;
+}
+
+.line {
+    width: 60px;
+    height: 1px;
+    background-color: #a58b70;
+    margin: 0 auto;
+}
+
+.about-box p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+h2 {
+    font-size: 19px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.signature {
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .about-box {
+        width: 100%;
+        min-height: 500px;
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}

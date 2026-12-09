@@ -1,0 +1,70 @@
+/* ortak.css — Ana sayfa dışındaki tüm sayfalarda aynı görünen
+   üst menü ve alt bilgi. Her sayfanın kendi CSS dosyasından SONRA eklenir. */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px 50px;
+    background-color: white;
+    border-bottom: 1px solid #eee5dc;
+}
+
+header .logo {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #292521;
+    text-decoration: none;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+header nav a {
+    color: #292521;
+    text-decoration: none;
+    font-size: 15px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid transparent;
+}
+
+header nav a:hover {
+    color: #98765b;
+}
+
+/* Bulunulan sayfanın bağlantısı altı çizili görünür */
+header nav a.aktif {
+    border-bottom-color: #98765b;
+    color: #98765b;
+}
+
+footer {
+    background-color: #292521;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #e6d3c1;
+}
+
+/* Telefon: logo üstte, menü ortalı ve alt satıra kayar */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    header nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+}

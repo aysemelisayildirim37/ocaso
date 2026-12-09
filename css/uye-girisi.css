@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f0e8;
+    color: #554536;
+    font-family: Georgia, serif;
+}
+
+/* ÜST MENÜ */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid #d8cabb;
+}
+
+.logo {
+    font-size: 30px;
+    color: #554536;
+    text-decoration: none;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #554536;
+}
+
+/* GİRİŞ ALANI */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 470px;
+    padding: 45px;
+    border: 1px solid #d8cabb;
+    background-color: #f8f5ef;
+}
+
+.small-title {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.login-box h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    color: #806b55;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* SEKMELER */
+
+.tabs {
+    display: flex;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #d8cabb;
+}
+
+.tabs button {
+    width: 50%;
+    padding: 13px;
+    border: none;
+    background: transparent;
+    color: #806b55;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    color: #554536;
+    border-bottom: 2px solid #806b55;
+}
+
+/* FORM */
+
+form label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+form input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #d8cabb;
+    background-color: #fffdf9;
+    color: #554536;
+    outline: none;
+    font-family: Georgia, serif;
+}
+
+form input:focus {
+    border-color: #806b55;
+}
+
+/* ANA BUTON */
+
+.main-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #554536;
+    color: white;
+    border: 1px solid #554536;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #806b55;
+}
+
+/* MESAJ */
+
+.message {
+    text-align: center;
+    color: #806b55;
+    font-size: 13px;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+/* ALT BİLGİ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #d8cabb;
+}
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .login-box {
+        padding: 30px 22px;
+    }
+
+}
