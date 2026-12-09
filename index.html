@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyum sağlamasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Yazın Zarafeti</title>
+
+    <!-- Sayfanın tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Üst menü alanını oluşturuyorum -->
+    <header>
+        <div class="ust-menu">
+
+            <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+            <a href="index.html" class="logo">OCASO</a>
+
+            <!-- Sayfalar arasında geçiş yapmak için menü oluşturuyorum -->
+            <nav>
+                <ul>
+
+                    <li>
+                        <a href="index.html">Ana Sayfa</a>
+                    </li>
+
+                    <li>
+                        <a href="hakkimizda.html">Hakkımızda</a>
+                    </li>
+
+                    <!-- Ürünler menüsünün altına kategorileri ekliyorum -->
+                    <li class="urun-menu">
+                        <a href="urunler.html">Ürünler</a>
+
+                        <ul class="alt-menu">
+                            <li>
+                                <a href="pareo.html">Pareo</a>
+                            </li>
+
+                            <li>
+                                <a href="omuz-sallari.html">Omuz Şalları</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="sepet.html">Sepet</a>
+                    </li>
+
+                    <li>
+                        <a href="iletisim.html">İletişim</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <!-- Üye girişi ve hesap işlemlerinin bulunduğu alanı oluşturuyorum -->
+            <div class="uye-alani">
+
+                <div class="account-menu">
+
+                    <!-- Kullanıcıyı üye giriş sayfasına yönlendiriyorum -->
+                    <a href="uye-girisi.html" id="accountLink">
+                        Üye Girişi / Üye Ol
+                    </a>
+
+                    <!-- Kullanıcı giriş yaptıktan sonra çıkış yapabilmesi için menü ekliyorum -->
+                    <div id="accountDropdown" class="dropdown">
+                        <button onclick="logout()">
+                            Çıkış Yap
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Ana sayfanın içeriklerini bu bölümde topluyorum -->
+    <main>
+
+        <!-- Ana görselin ve marka tanıtım yazılarının bulunduğu alanı oluşturuyorum -->
+        <section class="ana-alan">
+
+            <div class="ana-yazi">
+
+                <!-- Koleksiyonun tanıtım yazısını ekliyorum -->
+                <p class="kucuk-baslik">
+                    OCASO OF FRINGED SCARF COLLECTION
+                </p>
+
+                <!-- Ana sayfanın büyük başlığını yazıyorum -->
+                <h1>
+                    Zarafeti<br>
+                    Keşfedin
+                </h1>
+
+                <!-- Marka ve ürünler hakkında kısa bir açıklama ekliyorum -->
+                <p class="aciklama">
+                    Özgün pareo ve omuz şalı koleksiyonumuzla
+                    tarzınıza zarif bir dokunuş katın.
+                </p>
+
+                <!-- Butona tıklandığında ürünler sayfasına gidilmesini sağlıyorum -->
+                <a href="urunler.html" class="urun-butonu">
+                    Ürünleri İnceleyin
+                </a>
+
+            </div>
+
+
+            <!-- Ana sayfada gösterilecek ürün görselini ekliyorum -->
+            <div class="ana-gorsel">
+
+                <img
+                    src="images/bordoyaka.jpeg"
+                    alt="OCASO yaz koleksiyonu"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- Ürün kategorilerini tanıtmak için yeni bir bölüm oluşturuyorum -->
+        <section class="kategoriler">
+
+            <div class="bolum-basligi">
+
+                <!-- Koleksiyon bölümünün üst açıklamasını ekliyorum -->
+                <p>OCASO KOLEKSİYONU</p>
+
+                <h2>
+                    Koleksiyonlarımızı Keşfedin
+                </h2>
+
+            </div>
+
+
+            <!-- Pareo ve omuz şalı kategorileri için kartlar oluşturuyorum -->
+            <div class="kategori-kartlari">
+
+                <!-- Bu karta tıklandığında pareo sayfasına gidiliyor -->
+                <a href="pareo.html" class="kategori-karti">
+
+                    <h3>Pareo</h3>
+
+                    <p>
+                        Yazın vazgeçilmez parçaları
+                    </p>
+
+                    <span>Ürünleri Gör →</span>
+
+                </a>
+
+
+                <!-- Bu karta tıklandığında omuz şalları sayfasına gidiliyor -->
+                <a href="omuz-sallari.html" class="kategori-karti">
+
+                    <h3>Omuz Şalları</h3>
+
+                    <p>
+                        Zarif ve şık dokunuşlar
+                    </p>
+
+                    <span>Ürünleri Gör →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Sayfanın en altındaki telif ve marka bilgilerini ekliyorum -->
+    <footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p>Yazın zarafetini keşfedin.</p>
+    </footer>
+
+
+    <!-- Genel JavaScript işlemlerinin bulunduğu dosyaya bağlanıyorum.
+         Bu dosyada hesap girişi, çıkış yapma ve ortak sayfa işlemleri bulunuyor. -->
+    <script src="js/genel-islemler.js"></script>
+
+</body>
+
+</html>

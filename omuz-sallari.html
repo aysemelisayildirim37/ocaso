@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyumlu olmasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Omuz Şalları</title>
+
+    <!-- Omuz şalları sayfasının tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/omuz-sallari.css">
+
+    <!-- Ortak menü ve alt bilgi tasarımı -->
+    <link rel="stylesheet" href="css/ortak.css">
+</head>
+
+<body>
+
+    <!-- Sayfanın üst kısmında logo ve diğer sayfalara ait bağlantıları oluşturuyorum -->
+    <header>
+
+        <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+        <a href="index.html" class="logo">OCASO</a>
+
+        <!-- Tüm sayfalarda aynı olan ortak menü -->
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html" class="aktif" aria-current="page">Ürünler</a>
+            <a href="sepet.html">Sepet</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="uye-girisi.html">Üye Girişi</a>
+        </nav>
+    </header>
+
+    <!-- Omuz şalları koleksiyonunun başlık ve tanıtım alanını oluşturuyorum -->
+    <section class="baslik">
+
+        <!-- Koleksiyonun marka adını ekliyorum -->
+        <p>OCASO COLLECTION</p>
+
+        <!-- Sayfanın ana başlığını belirliyorum -->
+        <h1>Omuz Şalları Koleksiyonu</h1>
+
+        <!-- Koleksiyon hakkında kısa bir tanıtım yazısı ekliyorum -->
+        <p>Zarafetin en şık tamamlayıcısı.</p>
+    </section>
+
+    <!-- Ürünlerin yan yana kartlar halinde gösterileceği alanı oluşturuyorum -->
+    <section class="sallar-grid">
+
+        <!-- Birinci omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Siyah omuz şalının görselini proje klasöründen sayfaya ekliyorum -->
+            <img src="images/siyahomuzsali.jpeg" alt="Black Fringed Scarf">
+
+            <!-- Ürünün adını ve fiyatını gösteriyorum -->
+            <h2>Black Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Ürünü incele butonuyla detay sayfasına gidiyorum.
+                 URL üzerinden black bilgisini göndererek siyah şalın açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=black">Ürünü İncele</a>
+        </div>
+
+        <!-- İkinci omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Kahverengi omuz şalının görselini sayfaya ekliyorum -->
+            <img src="images/kahveomuzsali.jpeg" alt="Brown Fringed Scarf">
+
+            <!-- Ürünün adını ve fiyatını gösteriyorum -->
+            <h2>Brown Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Detay sayfasına brown bilgisini göndererek kahverengi şalın açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=brown">Ürünü İncele</a>
+        </div>
+
+        <!-- Üçüncü omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Bordo omuz şalının görselini sayfaya ekliyorum -->
+            <img src="images/bordoomuzsali.jpeg" alt="Burgundy Fringed Scarf">
+
+            <!-- Ürünün adını ve fiyatını gösteriyorum -->
+            <h2>Burgundy Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Detay sayfasına burgundy bilgisini göndererek bordo şalın açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=burgundy">Ürünü İncele</a>
+        </div>
+
+    </section>
+
+    <!-- Sayfanın en altına marka ve telif bilgisini ekliyorum -->
+    <footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p><a href="iletisim.html">İletişim</a> · <a href="urunler.html">Ürünler</a> · <a href="sepet.html">Sepet</a></p>
+    </footer>
+
+</body>
+</html>

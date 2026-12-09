@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyumlu olmasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Üye Girişi</title>
+
+    <!-- Üye girişi sayfasının tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/uye-girisi.css">
+
+    <!-- Ortak menü ve alt bilgi tasarımı -->
+    <link rel="stylesheet" href="css/ortak.css">
+</head>
+
+<body>
+
+<!-- Sayfanın üst kısmındaki logo ve diğer sayfalara ait bağlantıları oluşturuyorum -->
+<header>
+
+        <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+        <a href="index.html" class="logo">OCASO</a>
+
+        <!-- Tüm sayfalarda aynı olan ortak menü -->
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html">Ürünler</a>
+            <a href="sepet.html">Sepet</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="uye-girisi.html" class="aktif" aria-current="page">Üye Girişi</a>
+        </nav>
+    </header>
+
+<!-- Üye girişi ve kayıt işlemlerinin bulunduğu ana alanı oluşturuyorum -->
+<main>
+
+    <div class="login-container">
+
+        <!-- Giriş ve üyelik formlarını aynı kutu içerisinde topluyorum -->
+        <div class="login-box">
+
+            <!-- Sayfanın marka açıklamasını ekliyorum -->
+            <p class="small-title">OCASO COLLECTION</p>
+
+            <!-- Kullanıcıyı karşılamak için ana başlığı ekliyorum -->
+            <h1>Hoş Geldiniz</h1>
+
+            <!-- Üyelik ve alışveriş hakkında kısa bir açıklama yazıyorum -->
+            <p class="description">
+                OCASO dünyasına katılın ve alışverişin keyfini çıkarın.
+            </p>
+
+            <!-- Kullanıcının giriş ve üyelik formları arasında geçiş yapabilmesi için sekmeler oluşturuyorum -->
+            <div class="tabs">
+
+                <!-- Bu butona tıklandığında showLogin fonksiyonu çalışarak giriş formunu gösteriyor -->
+                <button id="loginTab" class="active" onclick="showLogin()">
+                    Üye Girişi
+                </button>
+
+                <!-- Bu butona tıklandığında showRegister fonksiyonu çalışarak üyelik formunu gösteriyor -->
+                <button id="registerTab" onclick="showRegister()">
+                    Üye Ol
+                </button>
+
+            </div>
+
+            <!-- Kullanıcının kayıtlı hesabıyla giriş yapacağı formu oluşturuyorum -->
+            <form id="loginForm">
+
+                <!-- Kullanıcının e-posta adresini girmesi için alan ekliyorum -->
+                <label>E-posta Adresi</label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="ornek@gmail.com"
+                    required
+                >
+
+                <!-- Kullanıcının hesap şifresini girmesi için alan oluşturuyorum -->
+                <label>Şifre</label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Şifrenizi girin"
+                    required
+                >
+
+                <!-- Form gönderildiğinde giriş işlemini başlatıyorum -->
+                <button type="submit" class="main-button">
+                    Giriş Yap
+                </button>
+
+                <!-- Giriş işlemi sonucunda bilgilendirme mesajını göstereceğim alanı oluşturuyorum -->
+                <p id="loginMessage" class="message"></p>
+
+            </form>
+
+            <!-- Yeni kullanıcıların hesap oluşturabilmesi için üyelik formunu hazırlıyorum.
+                 İlk açılışta display:none ile bu formu gizli tutuyorum -->
+            <form id="registerForm" style="display:none;">
+
+                <!-- Yeni üyenin adını ve soyadını girmesi için alan ekliyorum -->
+                <label>Ad Soyad</label>
+
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Adınız ve soyadınız"
+                    required
+                >
+
+                <!-- Yeni üyenin e-posta adresini alıyorum -->
+                <label>E-posta Adresi</label>
+
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="ornek@gmail.com"
+                    required
+                >
+
+                <!-- Kullanıcının yeni bir şifre oluşturmasını sağlıyorum -->
+                <label>Şifre</label>
+
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Şifrenizi oluşturun"
+                    minlength="6"
+                    required
+                >
+
+                <!-- Kullanıcının oluşturduğu şifreyi tekrar girmesini istiyorum -->
+                <label>Şifre Tekrarı</label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Şifrenizi tekrar girin"
+                    minlength="6"
+                    required
+                >
+
+                <!-- Form gönderildiğinde yeni üyelik oluşturma işlemini başlatıyorum -->
+                <button type="submit" class="main-button">
+                    Üyeliğimi Oluştur
+                </button>
+
+                <!-- Üyelik işlemi sonucunda bilgilendirme mesajını göstereceğim alanı oluşturuyorum -->
+                <p id="registerMessage" class="message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- Sayfanın en altına marka ve telif bilgisini ekliyorum -->
+<footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p><a href="iletisim.html">İletişim</a> · <a href="urunler.html">Ürünler</a> · <a href="sepet.html">Sepet</a></p>
+    </footer>
+
+
+<!-- Üye girişi, yeni üyelik oluşturma ve form kontrol işlemlerinin bulunduğu JavaScript dosyasına bağlanıyorum -->
+<script src="js/form-kontrol.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyumlu olmasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Ürünler</title>
+
+    <!-- Ürünler sayfasının tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/urunler.css">
+
+    <!-- Ortak menü ve alt bilgi tasarımı -->
+    <link rel="stylesheet" href="css/ortak.css">
+</head>
+
+<body>
+
+    <!-- Sayfanın üst kısmındaki logo ve menü bağlantılarını oluşturuyorum -->
+    <header>
+
+        <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+        <a href="index.html" class="logo">OCASO</a>
+
+        <!-- Tüm sayfalarda aynı olan ortak menü -->
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html" class="aktif" aria-current="page">Ürünler</a>
+            <a href="sepet.html">Sepet</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="uye-girisi.html">Üye Girişi</a>
+        </nav>
+    </header>
+
+    <!-- Ürünler sayfasının başlık ve tanıtım alanını oluşturuyorum -->
+    <section class="baslik">
+
+        <!-- Markanın koleksiyon adını ekliyorum -->
+        <p>OCASO OF FRINGED SCARF COLLECTION</p>
+
+        <!-- Sayfanın ana başlığını belirliyorum -->
+        <h1>Koleksiyonumuzu Keşfedin</h1>
+
+        <!-- Koleksiyon hakkında kısa bir tanıtım yazısı ekliyorum -->
+        <p>Tarzınızı tamamlayacak özel tasarımlar.</p>
+    </section>
+
+    <!-- Pareo ve omuz şalı ürünlerini kartlar halinde göstereceğim alanı oluşturuyorum -->
+    <section class="urunler-grid">
+
+        <!-- Amor isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Amor ürününün görselini proje klasöründen sayfaya ekliyorum -->
+            <img src="images/amor.jpeg" alt="Amor Pareo">
+
+            <!-- Ürünün adını ve fiyatını gösteriyorum -->
+            <h2>Amor Pareo</h2>
+            <p>750 TL</p>
+
+            <!-- Ürün detay sayfasına amor bilgisini göndererek doğru ürünün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=amor">Ürünü İncele</a>
+        </div>
+
+        <!-- Estrella isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/estrella.jpeg" alt="Estrella Pareo">
+
+            <h2>Estrella Pareo</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasına estrella bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=estrella">Ürünü İncele</a>
+        </div>
+
+        <!-- Linda isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/linda.jpeg" alt="Linda Pareo">
+
+            <h2>Linda Pareo</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasında Linda ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=linda">Ürünü İncele</a>
+        </div>
+
+        <!-- Siyah omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/siyahomuzsali.jpeg" alt="Black Fringed Scarf">
+
+            <h2>Black Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Detay sayfasına black bilgisini göndererek siyah şalın açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=black">Ürünü İncele</a>
+        </div>
+
+        <!-- Kahverengi omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/kahveomuzsali.jpeg" alt="Brown Fringed Scarf">
+
+            <h2>Brown Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Detay sayfasına brown bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=brown">Ürünü İncele</a>
+        </div>
+
+        <!-- Bordo omuz şalının ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/bordoomuzsali.jpeg" alt="Burgundy Fringed Scarf">
+
+            <h2>Burgundy Fringed Scarf</h2>
+            <p>1.000 TL</p>
+
+            <!-- Detay sayfasına burgundy bilgisini göndererek bordo şalın açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=burgundy">Ürünü İncele</a>
+        </div>
+
+        <!-- Lydia isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/lydia.jpeg" alt="Lydia Pareo">
+
+            <h2>Lydia Pareo</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasına lydia bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=lydia">Ürünü İncele</a>
+        </div>
+
+        <!-- Medusa isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/medusa.jpeg" alt="Medusa Pareo">
+
+            <h2>Medusa Pareo</h2>
+            <p>900 TL</p>
+
+            <!-- Detay sayfasında Medusa ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=medusa">Ürünü İncele</a>
+        </div>
+
+        <!-- Noche isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/noche.jpeg" alt="Noche Pareo">
+
+            <h2>Noche Pareo</h2>
+            <p>850 TL</p>
+
+            <!-- Detay sayfasına noche bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=noche">Ürünü İncele</a>
+        </div>
+
+        <!-- Sirena isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/sirena.jpeg" alt="Sirena Pareo">
+
+            <h2>Sirena Pareo</h2>
+            <p>900 TL</p>
+
+            <!-- Detay sayfasında Sirena ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=sirena">Ürünü İncele</a>
+        </div>
+
+        <!-- Sueño isimli pareonun ürün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <img src="images/sueno.jpeg" alt="Sueño Pareo">
+
+            <h2>Sueño Pareo</h2>
+            <p>850 TL</p>
+
+            <!-- Detay sayfasına sueno bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=sueno">Ürünü İncele</a>
+        </div>
+
+    </section>
+
+    <!-- Sayfanın en altına marka ve telif bilgisini ekliyorum -->
+    <footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p><a href="iletisim.html">İletişim</a> · <a href="urunler.html">Ürünler</a> · <a href="sepet.html">Sepet</a></p>
+    </footer>
+
+</body>
+</html>

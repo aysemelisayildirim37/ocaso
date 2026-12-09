@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyumlu olmasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Pareo Koleksiyonu</title>
+
+    <!-- Pareo sayfasının tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/pareo.css">
+
+    <!-- Ortak menü ve alt bilgi tasarımı -->
+    <link rel="stylesheet" href="css/ortak.css">
+</head>
+
+<body>
+
+    <!-- Sayfanın üst kısmında logo ve diğer sayfalara ait bağlantıları oluşturuyorum -->
+    <header>
+
+        <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+        <a href="index.html" class="logo">OCASO</a>
+
+        <!-- Tüm sayfalarda aynı olan ortak menü -->
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html" class="aktif" aria-current="page">Ürünler</a>
+            <a href="sepet.html">Sepet</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="uye-girisi.html">Üye Girişi</a>
+        </nav>
+    </header>
+
+    <!-- Pareo koleksiyonunun başlık ve tanıtım alanını oluşturuyorum -->
+    <section class="baslik">
+
+        <!-- Koleksiyonun marka adını ekliyorum -->
+        <p>OCASO COLLECTION</p>
+
+        <!-- Sayfanın ana başlığını belirliyorum -->
+        <h1>Pareo Koleksiyonu</h1>
+
+        <!-- Koleksiyon hakkında kısa bir tanıtım yazısı ekliyorum -->
+        <p>Yazın zarafetini tarzınızla buluşturun.</p>
+    </section>
+
+    <!-- Pareo ürünlerini kartlar halinde göstermek için bu alanı oluşturuyorum -->
+    <section class="pareo-grid">
+
+        <!-- Sirena isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Sirena ürününün görselini ana proje klasöründen sayfaya ekliyorum -->
+            <img src="images/sirena.jpeg" alt="sirena">
+
+            <!-- Ürünün adını ve fiyatını gösteriyorum -->
+            <h2>Sirena</h2>
+            <p>900 TL</p>
+
+            <!-- Ürün detay sayfasına sirena bilgisini göndererek doğru ürünün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=sirena">Ürünü İncele</a>
+        </div>
+
+        <!-- Sueno isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Sueno ürününün görselini sayfaya ekliyorum -->
+            <img src="images/sueno.jpeg" alt="sueno">
+
+            <h2>Sueno</h2>
+            <p>850 TL</p>
+
+            <!-- Detay sayfasına sueno bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=sueno">
+    Ürünü İncele
+</a>
+        </div>
+
+        <!-- Noche isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Noche ürününün görselini sayfaya ekliyorum -->
+            <img src="images/noche.jpeg" alt="noche">
+
+            <h2>Noche</h2>
+            <p>850 TL</p>
+
+            <!-- Detay sayfasında Noche ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=noche">Ürünü İncele</a>
+        </div>
+
+        <!-- Medusa isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Medusa ürününün görselini sayfaya ekliyorum -->
+            <img src="images/medusa.jpeg" alt="medusa">
+
+            <h2>Medusa</h2>
+            <p>900 TL</p>
+
+            <!-- Detay sayfasına medusa bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=medusa">Ürünü İncele</a>
+        </div>
+
+        <!-- Lydia isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Lydia ürününün görselini sayfaya ekliyorum -->
+            <img src="images/lydia.jpeg" alt="lydia">
+
+            <h2>Lydia</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasında Lydia ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=lydia">Ürünü İncele</a>
+        </div>
+
+        <!-- Amor isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Amor ürününün görselini sayfaya ekliyorum -->
+            <img src="images/amor.jpeg" alt="amor">
+
+            <h2>Amor</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasına amor bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=amor">Ürünü İncele</a>
+        </div>
+
+        <!-- Estrella isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Estrella ürününün görselini sayfaya ekliyorum -->
+            <img src="images/estrella.jpeg" alt="estrella">
+
+            <h2>Estrella</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasında Estrella ürününün açılmasını sağlıyorum -->
+            <a href="urun-detay.html?urun=estrella">Ürünü İncele</a>
+        </div>
+
+        <!-- Linda isimli ürünün kartını oluşturuyorum -->
+        <div class="urun-kart">
+
+            <!-- Linda ürününün görselini sayfaya ekliyorum -->
+            <img src="images/linda.jpeg" alt="linda">
+
+            <h2>Linda</h2>
+            <p>750 TL</p>
+
+            <!-- Detay sayfasına linda bilgisini gönderiyorum -->
+            <a href="urun-detay.html?urun=linda">Ürünü İncele</a>
+        </div>
+
+    </section>
+
+    <!-- Sayfanın en altına marka ve telif bilgisini ekliyorum -->
+    <footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p><a href="iletisim.html">İletişim</a> · <a href="urunler.html">Ürünler</a> · <a href="sepet.html">Sepet</a></p>
+    </footer>
+
+</body>
+</html>

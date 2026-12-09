@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin düzgün görünmesini sağlıyorum -->
+    <meta charset="UTF-8">
+
+    <!-- Sayfanın telefon ve tablet ekranlarına uyumlu olmasını sağlıyorum -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tarayıcı sekmesinde görünecek sayfa başlığını belirliyorum -->
+    <title>OCASO | Teslimat ve Ödeme</title>
+
+    <!-- Ödeme sayfasının tasarım ayarlarının bulunduğu CSS dosyasına bağlanıyorum -->
+    <link rel="stylesheet" href="css/odeme.css">
+
+    <!-- Ortak menü ve alt bilgi tasarımı -->
+    <link rel="stylesheet" href="css/ortak.css">
+</head>
+
+<body>
+
+<!-- Sayfanın üst kısmında logo ve sayfa bağlantılarını oluşturuyorum -->
+<header>
+
+        <!-- Logoya tıklandığında ana sayfaya dönülmesini sağlıyorum -->
+        <a href="index.html" class="logo">OCASO</a>
+
+        <!-- Tüm sayfalarda aynı olan ortak menü -->
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="urunler.html">Ürünler</a>
+            <a href="sepet.html" class="aktif" aria-current="page">Sepet</a>
+            <a href="iletisim.html">İletişim</a>
+            <a href="uye-girisi.html">Üye Girişi</a>
+        </nav>
+    </header>
+
+<!-- Teslimat ve ödeme işlemlerinin bulunduğu ana alanı oluşturuyorum -->
+<main class="container">
+
+    <!-- Sayfanın üst açıklamasını ve ana başlığını ekliyorum -->
+    <p class="small-title">OCASO COLLECTION</p>
+    <h1>Teslimat ve Ödeme</h1>
+
+    <!-- Kullanıcının teslimat ve ödeme bilgilerini gireceği formu oluşturuyorum -->
+    <form id="orderForm">
+
+        <!-- Teslimat bilgilerinin girileceği bölümü oluşturuyorum -->
+        <section class="form-box">
+
+            <h2>Teslimat Bilgileri</h2>
+
+            <!-- Müşterinin ad ve soyadını girmesini sağlıyorum -->
+            <label>Ad Soyad</label>
+            <input type="text" id="customerName" required>
+
+            <!-- Siparişle ilgili iletişim için e-posta adresini alıyorum -->
+            <label>E-posta Adresi</label>
+            <input type="email" id="customerEmail" required>
+
+            <!-- Müşterinin telefon numarasını girmesi için alan ekliyorum -->
+            <label>Telefon Numarası</label>
+            <input type="tel" id="phone" placeholder="05XX XXX XX XX" required>
+
+            <!-- İl ve ilçe bilgilerini yan yana göstermek için iki sütun kullanıyorum -->
+            <div class="two-columns">
+
+                <div>
+                    <label>İl</label>
+                    <input type="text" id="city" required>
+                </div>
+
+                <div>
+                    <label>İlçe</label>
+                    <input type="text" id="district" required>
+                </div>
+
+            </div>
+
+            <!-- Ürünün gönderileceği açık adresi alıyorum -->
+            <label>Açık Adres</label>
+            <textarea id="address" rows="4"
+                placeholder="Mahalle, sokak, bina ve daire numarası..."
+                required></textarea>
+
+            <!-- Teslimat için posta kodu alanı ekliyorum -->
+            <label>Posta Kodu</label>
+            <input type="text" id="postalCode" required>
+
+        </section>
+
+
+        <!-- Kart bilgilerinin girileceği ödeme bölümünü oluşturuyorum -->
+        <section class="form-box">
+
+            <h2>Ödeme Bilgileri</h2>
+
+            <!-- Bunun gerçek ödeme sistemi olmadığını kullanıcıya belirtiyorum -->
+            <p class="demo-note">
+                Bu alan okul projesi kapsamında demo olarak hazırlanmıştır.
+                Gerçek ödeme alınmamaktadır.
+            </p>
+
+            <!-- Kart üzerinde yazan ismi girmesi için alan oluşturuyorum -->
+            <label>Kart Üzerindeki İsim</label>
+            <input type="text" id="cardName"
+                placeholder="Ad Soyad" required>
+
+            <!-- Kart numarasının girileceği alanı oluşturuyorum -->
+            <label>Kart Numarası</label>
+            <input type="text" id="cardNumber"
+                placeholder="DEMO KART NUMARASI"
+                maxlength="19" required>
+
+            <!-- Kartın son kullanma tarihi ve CVV bilgilerini yan yana gösteriyorum -->
+            <div class="two-columns">
+
+                <div>
+                    <label>Son Kullanma Tarihi</label>
+                    <input type="text" id="expiry"
+                        placeholder="AA/YY" maxlength="5" required>
+                </div>
+
+                <div>
+                    <label>CVV</label>
+                    <input type="text" id="cvv"
+                        placeholder="DEMO" maxlength="4" required>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Kullanıcının sipariş detaylarını görebileceği özet alanını oluşturuyorum -->
+        <section class="order-summary">
+
+            <h2>Sipariş Özeti</h2>
+
+            <!-- Sepetteki ürünleri JavaScript ile buraya ekliyorum -->
+            <div id="orderItems"></div>
+
+            <!-- Sepetin toplam tutarını göstereceğim alanı oluşturuyorum -->
+            <div class="total">
+                <span>Genel Toplam</span>
+                <strong id="orderTotal">0 TL</strong>
+            </div>
+
+            <!-- Form gönderildiğinde sipariş tamamlama işlemini başlatıyorum -->
+            <button type="submit" class="complete-button">
+                Siparişi Tamamla
+            </button>
+
+        </section>
+
+    </form>
+
+</main>
+
+
+<!-- Sayfanın en altına marka ve telif bilgisini ekliyorum -->
+<footer>
+        <p>© 2026 OCASO | Yazın Zarafeti</p>
+        <p><a href="iletisim.html">İletişim</a> · <a href="urunler.html">Ürünler</a> · <a href="sepet.html">Sepet</a></p>
+    </footer>
+
+
+<script>
+
+// Sepetteki ürünleri tarayıcının localStorage alanından alıyorum.
+// Daha önce ürün eklenmemişse boş bir dizi kullanıyorum.
+let cart = JSON.parse(
+    localStorage.getItem("ocasoCart") || "[]"
+);
+
+// Sipariş özetindeki ürünleri göstereceğim alanı seçiyorum.
+const orderItems = document.getElementById("orderItems");
+
+// Ürünlerin toplam fiyatını hesaplamak için başlangıç değerini sıfır yapıyorum.
+let total = 0;
+
+
+// SEPETİ KONTROL ET
+
+// Sepette ürün olup olmadığını kontrol ediyorum.
+if (cart.length === 0) {
+
+    // Sepet boşsa kullanıcıya uyarı gösteriyorum.
+    alert("Sepetiniz boş!");
+
+    // Kullanıcıyı tekrar sepet sayfasına yönlendiriyorum.
+    window.location.href = "sepet.html";
+
+}
+
+
+// SİPARİŞ ÖZETİNİ GÖSTER
+
+// Sepette bulunan ürünleri tek tek dolaşıyorum.
+cart.forEach(function(item) {
+
+    // Her ürünün fiyatını miktarıyla çarparak ara toplamı hesaplıyorum.
+    let productTotal = item.price * item.quantity;
+
+    // Her ürünün ara toplamını genel toplama ekliyorum.
+    total += productTotal;
+
+    // Ürün adını, miktarını ve fiyatını sipariş özetine ekliyorum.
+    orderItems.innerHTML += `
+        <div class="order-item">
+            <span>${item.name} x ${item.quantity}</span>
+            <strong>${productTotal.toLocaleString("tr-TR")} TL</strong>
+        </div>
+    `;
+
+});
+
+// Hesapladığım genel toplamı ekranda gösteriyorum.
+// toLocaleString sayesinde fiyatı Türkiye sayı formatında yazdırıyorum.
+document.getElementById("orderTotal").innerText =
+    total.toLocaleString("tr-TR") + " TL";
+
+
+// ÜYE BİLGİLERİNİ OTOMATİK GETİR
+
+// Daha önce giriş yapan kullanıcının bilgilerini localStorage üzerinden alıyorum.
+// Giriş yapılmamışsa null değeri kullanıyorum.
+const loggedInUser = JSON.parse(
+    localStorage.getItem("ocasoLoggedIn") || "null"
+);
+
+// Kullanıcı giriş yapmışsa kayıtlı bilgilerini kontrol ediyorum.
+if (loggedInUser) {
+
+    // Kayıtlı ad ve soyadı teslimat formuna otomatik yazdırıyorum.
+    document.getElementById("customerName").value =
+        loggedInUser.name;
+
+    // Kayıtlı e-posta adresini de otomatik olarak getiriyorum.
+    document.getElementById("customerEmail").value =
+        loggedInUser.email;
+
+}
+
+
+// SİPARİŞİ TAMAMLA
+
+// Sipariş formu gönderildiğinde çalışacak işlemi tanımlıyorum.
+document.getElementById("orderForm").addEventListener(
+    "submit", function(event) {
+
+        // Form gönderildiğinde sayfanın kendiliğinden yenilenmesini engelliyorum.
+        event.preventDefault();
+
+        // Sepetin boş olup olmadığını tekrar kontrol ediyorum.
+        if (cart.length === 0) {
+
+            // Sepet boşsa kullanıcıya uyarı veriyorum.
+            alert("Sepetiniz boş!");
+
+            // Diğer işlemlerin devam etmesini engelliyorum.
+            return;
+        }
+
+        // Okul projesindeki demo siparişin oluşturulduğunu belirten mesajı gösteriyorum.
+        alert(
+            "Siparişiniz demo olarak başarıyla oluşturuldu! OCASO'yu tercih ettiğiniz için teşekkür ederiz."
+        );
+
+        // Sipariş tamamlandıktan sonra sepet bilgilerini localStorage üzerinden siliyorum.
+        localStorage.removeItem("ocasoCart");
+
+        // İşlem bittikten sonra kullanıcıyı ana sayfaya yönlendiriyorum.
+        window.location.href = "index.html";
+
+    }
+
+);
+
+</script>
+
+</body>
+</html>
